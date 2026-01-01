@@ -1,0 +1,7 @@
+// How to verify whether it is the same code on github open source repo and the program deployed chain?
+
+// Use the Program ID to retrieve the deployed program’s bytecode (or its hash) from the blockchain.
+// Compile the exact GitHub commit using the same compiler version, dependencies, and deterministic (verifiable) build settings.
+//If the rebuilt bytecode hash matches the on-chain bytecode hash exactly, the deployed program is proven to come from that GitHub source code.
+// OR
+// Use Solana's built-in tools or third-party services that provide program verification features.
